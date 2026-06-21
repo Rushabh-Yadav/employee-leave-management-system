@@ -1,0 +1,161 @@
+/* Custom Styles for Employee Leave Management System */
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+/* Layout Wrapper */
+.wrapper {
+    display: flex;
+    width: 100%;
+    align-items: stretch;
+}
+
+/* Sidebar Styling */
+#sidebar {
+    min-width: 260px;
+    max-width: 260px;
+    background: #0f172a !important; /* Deep dark slate */
+    color: #cbd5e1;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    min-height: 100vh;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.05);
+}
+
+#sidebar.active {
+    margin-left: -260px;
+}
+
+#sidebar .sidebar-header {
+    background: #020617; /* Darkest slate */
+    border-bottom: 1px solid #1e293b;
+}
+
+#sidebar ul.components {
+    padding: 15px 0;
+}
+
+#sidebar ul li a {
+    padding: 12px 20px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: block;
+    color: #94a3b8;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-radius: 8px;
+    margin: 4px 12px;
+}
+
+#sidebar ul li a:hover {
+    color: #ffffff;
+    background: #1e293b; /* Hover slate */
+}
+
+#sidebar ul li.active > a {
+    color: #ffffff;
+    background: #3b82f6; /* Modern Blue */
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+/* Content Area */
+#content {
+    width: 100%;
+    min-height: 100vh;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.navbar {
+    background: #ffffff;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+
+/* UI Cards */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+    background: #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+}
+
+/* Dashboard Stat Cards */
+.stat-card {
+    position: relative;
+    overflow: hidden;
+    color: #ffffff;
+}
+
+.stat-card-total {
+    background: linear-gradient(135deg, #6366f1, #4f46e5); /* Indigo */
+}
+
+.stat-card-approved {
+    background: linear-gradient(135deg, #10b981, #059669); /* Emerald */
+}
+
+.stat-card-pending {
+    background: linear-gradient(135deg, #f59e0b, #d97706); /* Amber */
+}
+
+.stat-card-rejected {
+    background: linear-gradient(135deg, #ef4444, #dc2626); /* Rose */
+}
+
+.stat-card-employees {
+    background: linear-gradient(135deg, #06b6d4, #0891b2); /* Cyan */
+}
+
+.stat-icon {
+    position: absolute;
+    right: 15px;
+    bottom: 10px;
+    font-size: 3.5rem;
+    opacity: 0.15;
+}
+
+/* Table Badges */
+.badge {
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.badge-pending {
+    background-color: #fef3c7 !important;
+    color: #d97706 !important;
+}
+
+.badge-approved {
+    background-color: #d1fae5 !important;
+    color: #059669 !important;
+}
+
+.badge-rejected {
+    background-color: #fee2e2 !important;
+    color: #dc2626 !important;
+}
+
+.badge-cancelled {
+    background-color: #f1f5f9 !important;
+    color: #64748b !important;
+}
+
+/* Responsive Sidebar behavior */
+@media (max-width: 768px) {
+    #sidebar {
+        margin-left: -260px;
+    }
+    #sidebar.active {
+        margin-left: 0;
+    }
+}
